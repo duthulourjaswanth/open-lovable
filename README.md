@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable), Firecrawl's open-source take on Lovable, kept for building websites and apps with AI. You chat with an AI model and it builds a React app live in a cloud sandbox. It can also take a website's URL, scrape it with Firecrawl and recreate it as a modern React site. It's a Next.js app, and it needs a Firecrawl API key, an AI provider key (Anthropic, OpenAI, Gemini or Groq) and a Vercel or E2B sandbox. Run it with `pnpm install` and then `pnpm dev`.
+
+---
+
 # Open Lovable
 
 Chat with AI to build React apps instantly. An example app made by the [Firecrawl](https://firecrawl.dev/?ref=open-lovable-github) team. For a complete cloud solution, check out [Lovable.dev](https://lovable.dev/) ❤️.
